@@ -36,6 +36,8 @@
 
 [**→ 浏览完整提示词库**](https://surgepix.ai/resources/zh/gpt-image-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_prompts)
 
+**[GPT Image 2.6 GIF 提示词](https://github.com/SurgePix/gpt-image-2-6-gif-prompts/blob/main/README_zh.md)** · 让静态图动起来，制作表情贴纸或循环动图。 [浏览 GIF 案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts&utm_content=gpt_image_2_prompts)
+
 [![GPT-Image-2 Prompt Library Preview](https://udefineus-ui-prod-1316642525.cos.ap-seoul.myqcloud.com/surgepix-resources/present/zh-gpt-image-2-prompt-character.png)](https://surgepix.ai/resources/zh/gpt-image-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_prompts)
 
 ---
